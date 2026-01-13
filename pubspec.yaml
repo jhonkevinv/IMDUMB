@@ -1,0 +1,48 @@
+name: imdumb
+description: "Aplicación Flutter para mostrar categorías de películas y detalles - Prueba Técnica"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # Networking
+  dio: ^5.9.0
+  
+  # Firebase
+  firebase_core: ^4.3.0
+  firebase_analytics: ^12.1.0
+  firebase_database: ^12.1.1
+  
+  # State Management - BLoC
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.8
+  
+  # Local Storage
+  shared_preferences: ^2.5.4
+  
+  # UI
+  flutter_html: ^3.0.0
+  
+  # Dependency Injection
+  get_it: ^9.2.0
+  
+  # Functional Programming
+  dartz: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true

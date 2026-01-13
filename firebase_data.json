@@ -1,0 +1,7 @@
+{
+  "app_config": {
+    "app_title": "IMDUMB",
+    "initial_message": "Bienvenido a IMDUMB",
+    "enable_recommendations": true
+  }
+}
