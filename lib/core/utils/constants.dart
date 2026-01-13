@@ -7,8 +7,12 @@ class AppConstants {
   static const String prefInitialMessage = 'initial_message';
   static const String prefEnableRecommendations = 'enable_recommendations';
   
+
+
   // Firebase paths
   static const String firebaseConfigPath = 'app_config';
+
+
 
   //url image
   static const String urlBaseImage = 'https://image.tmdb.org/t/p/w500';
